@@ -3,7 +3,7 @@
     "url": "https://harga-emas.org/",
     "source": "Harga-Emas.org",
     "technique_used": "Direct Request",
-    "scrape_date": "2026-12-05T13:49:36.549920"
+    "scrape_date": "2026-12-05T23:54:57.095503"
   },
   "data": {
     "technique": "direct_request",
@@ -18,18 +18,18 @@
         "rows": [
           {
             "Satuan": "Ounce (oz)",
-            "USD": "3.794,51(+143,59)",
-            "IDR": "69.766.475,66(+2.541.413,14)"
+            "USD": "3.794,51(+42,56)",
+            "IDR": "69.766.475,66(+824.397,34)"
           },
           {
             "Satuan": "Gram (gr)",
-            "USD": "122(+4,62)",
-            "IDR": "2.243.044,28(+81.708,33)"
+            "USD": "122(+1,37)",
+            "IDR": "2.243.044,28(+26.504,99)"
           },
           {
             "Satuan": "Kilogram (kg)",
-            "USD": "121.996,33(+4.616,53)",
-            "IDR": "2.243.044.280(+81.708.330)"
+            "USD": "121.996,33(+1.368,34)",
+            "IDR": "2.243.044.280(+26.504.990)"
           }
         ]
       },
@@ -515,7 +515,7 @@
         "offers": {
           "@type": "Offer",
           "availability": "https://schema.org/InStock",
-          "price": 2238115,
+          "price": 2238077,
           "priceCurrency": "IDR"
         },
         "provider": {
