@@ -3,7 +3,7 @@
     "url": "https://harga-emas.org/",
     "source": "Harga-Emas.org",
     "technique_used": "Direct Request",
-    "scrape_date": "2026-12-06T20:01:17.131269"
+    "scrape_date": "2026-12-07T05:42:08.827964"
   },
   "data": {
     "technique": "direct_request",
@@ -378,13 +378,13 @@
           },
           {
             "Kurs": "AUD",
-            "Beli": "12.0112",
-            "Jual": "12.2192"
+            "Beli": "12.0075",
+            "Jual": "12.221"
           },
           {
             "Kurs": "CAD",
-            "Beli": "12.8283",
-            "Jual": "13.0281"
+            "Beli": "12.8373",
+            "Jual": "13.0373"
           },
           {
             "Kurs": "CHF",
@@ -393,18 +393,18 @@
           },
           {
             "Kurs": "DKK",
-            "Beli": "2.6469",
-            "Jual": "2.6854"
+            "Beli": "2.6462",
+            "Jual": "2.6846"
           },
           {
             "Kurs": "EUR",
-            "Beli": "19.7647",
-            "Jual": "20.0855"
+            "Beli": "19.7574",
+            "Jual": "20.0818"
           },
           {
             "Kurs": "GBP",
-            "Beli": "23.7118",
-            "Jual": "24.0863"
+            "Beli": "23.7099",
+            "Jual": "24.09"
           },
           {
             "Kurs": "HKD",
@@ -413,12 +413,12 @@
           },
           {
             "Kurs": "JPY",
-            "Beli": "11341",
-            "Jual": "11562"
+            "Beli": "11344",
+            "Jual": "11565"
           },
           {
             "Kurs": "KRW",
-            "Beli": "1341",
+            "Beli": "1342",
             "Jual": "1456"
           },
           {
@@ -428,23 +428,23 @@
           },
           {
             "Kurs": "NZD",
-            "Beli": "9.811",
-            "Jual": "9.988"
+            "Beli": "9.8147",
+            "Jual": "9.9918"
           },
           {
             "Kurs": "SAR",
-            "Beli": "4.8692",
-            "Jual": "4.9363"
+            "Beli": "4.8696",
+            "Jual": "4.9365"
           },
           {
             "Kurs": "SEK",
-            "Beli": "1.7223",
-            "Jual": "1.8308"
+            "Beli": "1.7199",
+            "Jual": "1.8318"
           },
           {
             "Kurs": "SGD",
-            "Beli": "14.0916",
-            "Jual": "14.3198"
+            "Beli": "14.0959",
+            "Jual": "14.3242"
           },
           {
             "Kurs": "THB",
@@ -515,7 +515,7 @@
         "offers": {
           "@type": "Offer",
           "availability": "https://schema.org/InStock",
-          "price": 2233284,
+          "price": 2233253,
           "priceCurrency": "IDR"
         },
         "provider": {
