@@ -3,7 +3,7 @@
     "url": "https://harga-emas.org/",
     "source": "Harga-Emas.org",
     "technique_used": "Direct Request",
-    "scrape_date": "2026-12-05T23:54:57.095503"
+    "scrape_date": "2026-12-06T08:33:22.855705"
   },
   "data": {
     "technique": "direct_request",
@@ -18,18 +18,18 @@
         "rows": [
           {
             "Satuan": "Ounce (oz)",
-            "USD": "3.794,51(+42,56)",
-            "IDR": "69.766.475,66(+824.397,34)"
+            "USD": "3.794,51(0)",
+            "IDR": "69.766.475,66(0)"
           },
           {
             "Satuan": "Gram (gr)",
-            "USD": "122(+1,37)",
-            "IDR": "2.243.044,28(+26.504,99)"
+            "USD": "122(0)",
+            "IDR": "2.243.044,28(0)"
           },
           {
             "Satuan": "Kilogram (kg)",
-            "USD": "121.996,33(+1.368,34)",
-            "IDR": "2.243.044.280(+26.504.990)"
+            "USD": "121.996,33(0)",
+            "IDR": "2.243.044.280(0)"
           }
         ]
       },
@@ -99,7 +99,7 @@
           {
             "Satuan Gram": "",
             "Antam per Gram (Rp)": "Update harga LM Antam:23 Oktober 2026 pukul 10.46Harga pembelian kembali:Rp2.421.000/grm",
-            "Pegadaian per Gram (Rp)": "Update harga LM Pegadaian:05 Desember 2026"
+            "Pegadaian per Gram (Rp)": "Update harga LM Pegadaian:06 Desember 2026"
           }
         ]
       },
@@ -515,7 +515,7 @@
         "offers": {
           "@type": "Offer",
           "availability": "https://schema.org/InStock",
-          "price": 2238077,
+          "price": 2233284,
           "priceCurrency": "IDR"
         },
         "provider": {
