@@ -3,7 +3,7 @@
     "url": "https://harga-emas.org/",
     "source": "Harga-Emas.org",
     "technique_used": "Direct Request",
-    "scrape_date": "2026-12-20T21:11:44.814408"
+    "scrape_date": "2026-12-21T02:52:28.298152"
   },
   "data": {
     "technique": "direct_request",
@@ -383,7 +383,7 @@
           },
           {
             "Kurs": "CAD",
-            "Beli": "12.6555",
+            "Beli": "12.6547",
             "Jual": "12.8524"
           },
           {
@@ -393,8 +393,8 @@
           },
           {
             "Kurs": "DKK",
-            "Beli": "2.6059",
-            "Jual": "2.6437"
+            "Beli": "2.6066",
+            "Jual": "2.6444"
           },
           {
             "Kurs": "EUR",
@@ -403,13 +403,13 @@
           },
           {
             "Kurs": "GBP",
-            "Beli": "23.31",
-            "Jual": "23.6771"
+            "Beli": "23.2972",
+            "Jual": "23.6641"
           },
           {
             "Kurs": "HKD",
-            "Beli": "2.331",
-            "Jual": "2.3645"
+            "Beli": "2.3312",
+            "Jual": "2.3646"
           },
           {
             "Kurs": "JPY",
@@ -428,8 +428,8 @@
           },
           {
             "Kurs": "NZD",
-            "Beli": "9.7452",
-            "Jual": "9.9287"
+            "Beli": "9.7726",
+            "Jual": "9.9491"
           },
           {
             "Kurs": "SAR",
@@ -438,8 +438,8 @@
           },
           {
             "Kurs": "SEK",
-            "Beli": "1.6932",
-            "Jual": "1.7998"
+            "Beli": "1.6923",
+            "Jual": "1.8015"
           },
           {
             "Kurs": "SGD",
@@ -515,7 +515,7 @@
         "offers": {
           "@type": "Offer",
           "availability": "https://schema.org/InStock",
-          "price": 2189401,
+          "price": 2190029,
           "priceCurrency": "IDR"
         },
         "provider": {
