@@ -3,7 +3,7 @@
     "url": "https://harga-emas.org/",
     "source": "Harga-Emas.org",
     "technique_used": "Direct Request",
-    "scrape_date": "2026-12-20T11:15:32.920441"
+    "scrape_date": "2026-12-20T21:11:44.814408"
   },
   "data": {
     "technique": "direct_request",
@@ -373,8 +373,8 @@
         "rows": [
           {
             "Kurs": "AED",
-            "Beli": "4.953",
-            "Jual": "5.0651"
+            "Beli": "4.9525",
+            "Jual": "5.0646"
           },
           {
             "Kurs": "AUD",
@@ -433,8 +433,8 @@
           },
           {
             "Kurs": "SAR",
-            "Beli": "4.8684",
-            "Jual": "4.9379"
+            "Beli": "4.87",
+            "Jual": "4.9368"
           },
           {
             "Kurs": "SEK",
@@ -515,7 +515,7 @@
         "offers": {
           "@type": "Offer",
           "availability": "https://schema.org/InStock",
-          "price": 2189620,
+          "price": 2189401,
           "priceCurrency": "IDR"
         },
         "provider": {
