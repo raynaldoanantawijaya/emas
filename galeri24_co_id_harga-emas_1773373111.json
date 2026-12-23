@@ -3,97 +3,17 @@
     "url": "https://galeri24.co.id/harga-emas",
     "source": "Galeri24",
     "technique_used": "Network Capture + DOM Extraction",
-    "scrape_date": "2026-12-23T18:16:39.672057"
+    "scrape_date": "2026-12-24T01:50:04.959266"
   },
   "data": {
     "technique": "network_capture",
     "captured_apis": {
-      "https://galeri24.co.id/api/banners": [
-        {
-          "id": "4720e6c1-9bb9-4650-b58d-c7f6d668907c",
-          "group": "HERO",
-          "title": "-",
-          "description": "-",
-          "orderNumber": 0,
-          "ctaLabel": "",
-          "ctaUrl": "",
-          "imageName": "Info Pengiriman Online (1).png",
-          "imageMimeType": "image/png",
-          "imagePath": "images/9f113516e5c746dd6542b3277895c83c",
-          "createdAt": "2026-07-27T07:31:23.389Z",
-          "updatedAt": "2026-07-27T07:31:23.389Z"
-        },
-        {
-          "id": "fe244ad8-8ffb-44bc-bb13-5e7ef1fd81fb",
-          "group": "HERO",
-          "title": "-",
-          "description": "-",
-          "orderNumber": 0,
-          "ctaLabel": "",
-          "ctaUrl": "",
-          "imageName": "PAYDAY (1280 x 720 mm) (4).jpg",
-          "imageMimeType": "image/jpeg",
-          "imagePath": "images/4e9a38e042aae812cac75ffed7008640",
-          "createdAt": "2026-12-11T09:28:39.806Z",
-          "updatedAt": "2026-12-11T09:28:39.806Z"
-        },
-        {
-          "id": "50a2efd0-46de-4e24-9f0a-c1579c1de7a3",
-          "group": "HERO",
-          "title": "-",
-          "description": "-",
-          "orderNumber": 1,
-          "ctaLabel": "",
-          "ctaUrl": "",
-          "imageName": "Website Keunggulan Aplikasi.png",
-          "imageMimeType": "image/png",
-          "imagePath": "images/635b86afc3d137e1003af8c9011eea1a",
-          "createdAt": "2026-12-01T03:22:18.303Z",
-          "updatedAt": "2026-12-01T03:22:18.303Z"
-        },
-        {
-          "id": "cf4b1863-0955-429f-a021-0921485c6007",
-          "group": "HERO",
-          "title": ".",
-          "description": ".",
-          "orderNumber": 1,
-          "ctaLabel": "",
-          "ctaUrl": "",
-          "imageName": "Melayani Sepenuh Hati - 1600x900.png",
-          "imageMimeType": "image/png",
-          "imagePath": "images/11e0f5714449e2edf8749f88aeb9fef4",
-          "createdAt": "2025-12-20T07:46:35.871Z",
-          "updatedAt": "2025-12-22T01:37:33.705Z"
-        },
-        {
-          "id": "88398fdd-e801-46f5-b237-c202d2233593",
-          "group": "HERO",
-          "title": "-",
-          "description": "",
-          "orderNumber": 2,
-          "ctaLabel": "",
-          "ctaUrl": "",
-          "imageName": "Copy of Template - Banner Website  (3).png",
-          "imageMimeType": "image/png",
-          "imagePath": "images/a17b2a75191f64836ab6eb1d2b57ee3b",
-          "createdAt": "2024-11-20T08:37:57.954Z",
-          "updatedAt": "2026-06-11T14:27:14.221Z"
-        },
-        {
-          "id": "137cff33-49cc-4101-ae05-5f398dce737a",
-          "group": "HERO",
-          "title": ".",
-          "description": "",
-          "orderNumber": 4,
-          "ctaLabel": "",
-          "ctaUrl": "",
-          "imageName": "Promo EB Natal Emd Year.png",
-          "imageMimeType": "image/png",
-          "imagePath": "images/3823044a1079ac92c3c01eabf17640ba",
-          "createdAt": "2026-12-21T03:56:20.049Z",
-          "updatedAt": "2026-12-21T03:56:58.958Z"
-        }
-      ],
+      "https://galeri24.co.id/api/menu": {
+        "id": "8229e558-afe7-413e-af28-d590bbb12b79",
+        "menuTree": "[{\"label\":\"Profil Perusahaan\",\"children\":[{\"label\":\"Tentang Galeri 24\",\"pathQuery\":{\"key\":\"value\"},\"children\":[{\"label\":\"Sejarah Galeri 24\",\"pathParams\":{\"slug\":\"sejarah-perusahaan\"},\"pathName\":\"information-slug\"},{\"label\":\"Visi Misi\",\"pathParams\":{\"slug\":\"visi-misi\"},\"pathName\":\"information-slug\"},{\"label\":\"Struktur Organisasi\",\"pathParams\":{\"slug\":\"struktur-organisasi\"},\"pathName\":\"information-slug\",\"children\":[]}]},{\"label\":\"Manajemen\",\"children\":[{\"label\":\"Jajaran Komisaris\",\"pathParams\":{\"slug\":\"jajaran-komisaris\"},\"pathName\":\"information-slug\"},{\"label\":\"Jajaran Direksi\",\"pathParams\":{\"slug\":\"jajaran-direksi\"},\"pathName\":\"information-slug\"}]},{\"label\":\"Laporan Keuangan\",\"pathParams\":{\"slug\":\"laporan-keuangan\"},\"pathName\":\"information-slug\",\"children\":[]},{\"label\":\"Laporan Tahunan\",\"pathParams\":{\"slug\":\"laporan-tahunan\"},\"pathName\":\"information-slug\"}]},{\"label\":\"Produk & Layanan\",\"children\":[{\"label\":\"Produk Galeri 24\",\"children\":[{\"label\":\"Emas Batangan\",\"urlLink\":\"https://galeri24.co.id/produk/kategori/Emas%20Batangan\",\"children\":[]},{\"label\":\"Cincin\",\"urlLink\":\"https://galeri24.co.id/produk/kategori/Cincin\"},{\"label\":\"Gelang\",\"urlLink\":\"https://galeri24.co.id/produk/kategori/Gelang\",\"children\":[]},{\"label\":\"Kalung\",\"urlLink\":\"https://galeri24.co.id/produk/kategori/Kalung\"},{\"label\":\"Anting\",\"urlLink\":\"https://galeri24.co.id/produk/kategori/Anting\",\"children\":[]},{\"label\":\"Liontin\",\"urlLink\":\"https://galeri24.co.id/produk/kategori/Liontin\"},{\"label\":\"Berlian\",\"urlLink\":\"https://galeri24.co.id/produk/kategori/Berlian\",\"children\":[]},{\"label\":\"Souvenir\",\"urlLink\":\"https://galeri24.co.id/produk/kategori/Souvenir\"},{\"label\":\"Gift\",\"urlLink\":\"https://galeri24.co.id/produk/kategori/Gift\"}]},{\"label\":\"Layanan Galeri 24\",\"children\":[{\"label\":\"Perhiasan\",\"pathParams\":{\"slug\":\"perhiasan\"},\"urlLink\":\"\",\"pathName\":\"information-slug\"},{\"label\":\"Sentra Buyback Emas Galeri 24\",\"pathParams\":{\"slug\":\"sentra-buyback\"},\"pathName\":\"information-slug\"},{\"label\":\"Emas Custom Galeri 24\",\"pathParams\":{\"slug\":\"custom-emas\"},\"pathName\":\"information-slug\"},{\"label\":\"Konsinyasi Galeri 24\",\"pathParams\":{\"slug\":\"konsinyasi-emas-batangan\"},\"pathName\":\"information-slug\"}]},{\"label\":\"Syarat dan Ketentuan\",\"pathName\":\"information-slug\",\"pathParams\":{\"slug\":\"term-condition\"},\"children\":[]},{\"label\":\"FAQ\",\"pathName\":\"faq\"},{\"label\":\"Kebijakan Privasi\",\"pathName\":\"information-slug\",\"pathParams\":{\"slug\":\"privacy-policy\"},\"children\":[]},{\"label\":\"Persetujuan Data Nasabah\",\"pathParams\":{\"slug\":\"perlindungan-data-nasabah-o8wxp\"},\"pathName\":\"information-slug\"}]},{\"label\":\"Harga Emas\",\"pathName\":\"goldprice\",\"children\":[]},{\"label\":\"Outlet\",\"pathName\":\"outlet\"},{\"label\":\"Ruang Media\",\"children\":[{\"label\":\"Kabar Emas\",\"pathParams\":{\"slug\":\"Kabar-Emas\"},\"pathName\":\"articles-category-slug\"}]},{\"label\":\"Promo\",\"pathParams\":{\"slug\":\"Promo\"},\"pathName\":\"articles-category-slug\"}]",
+        "createdAt": "2023-12-02T05:45:36.077Z",
+        "updatedAt": "2026-09-16T01:59:44.450Z"
+      },
       "https://galeri24.co.id/api/product-categories?take=1000": {
         "count": 9,
         "next": null,
@@ -209,12 +129,92 @@
           }
         ]
       },
-      "https://galeri24.co.id/api/menu": {
-        "id": "8229e558-afe7-413e-af28-d590bbb12b79",
-        "menuTree": "[{\"label\":\"Profil Perusahaan\",\"children\":[{\"label\":\"Tentang Galeri 24\",\"pathQuery\":{\"key\":\"value\"},\"children\":[{\"label\":\"Sejarah Galeri 24\",\"pathParams\":{\"slug\":\"sejarah-perusahaan\"},\"pathName\":\"information-slug\"},{\"label\":\"Visi Misi\",\"pathParams\":{\"slug\":\"visi-misi\"},\"pathName\":\"information-slug\"},{\"label\":\"Struktur Organisasi\",\"pathParams\":{\"slug\":\"struktur-organisasi\"},\"pathName\":\"information-slug\",\"children\":[]}]},{\"label\":\"Manajemen\",\"children\":[{\"label\":\"Jajaran Komisaris\",\"pathParams\":{\"slug\":\"jajaran-komisaris\"},\"pathName\":\"information-slug\"},{\"label\":\"Jajaran Direksi\",\"pathParams\":{\"slug\":\"jajaran-direksi\"},\"pathName\":\"information-slug\"}]},{\"label\":\"Laporan Keuangan\",\"pathParams\":{\"slug\":\"laporan-keuangan\"},\"pathName\":\"information-slug\",\"children\":[]},{\"label\":\"Laporan Tahunan\",\"pathParams\":{\"slug\":\"laporan-tahunan\"},\"pathName\":\"information-slug\"}]},{\"label\":\"Produk & Layanan\",\"children\":[{\"label\":\"Produk Galeri 24\",\"children\":[{\"label\":\"Emas Batangan\",\"urlLink\":\"https://galeri24.co.id/produk/kategori/Emas%20Batangan\",\"children\":[]},{\"label\":\"Cincin\",\"urlLink\":\"https://galeri24.co.id/produk/kategori/Cincin\"},{\"label\":\"Gelang\",\"urlLink\":\"https://galeri24.co.id/produk/kategori/Gelang\",\"children\":[]},{\"label\":\"Kalung\",\"urlLink\":\"https://galeri24.co.id/produk/kategori/Kalung\"},{\"label\":\"Anting\",\"urlLink\":\"https://galeri24.co.id/produk/kategori/Anting\",\"children\":[]},{\"label\":\"Liontin\",\"urlLink\":\"https://galeri24.co.id/produk/kategori/Liontin\"},{\"label\":\"Berlian\",\"urlLink\":\"https://galeri24.co.id/produk/kategori/Berlian\",\"children\":[]},{\"label\":\"Souvenir\",\"urlLink\":\"https://galeri24.co.id/produk/kategori/Souvenir\"},{\"label\":\"Gift\",\"urlLink\":\"https://galeri24.co.id/produk/kategori/Gift\"}]},{\"label\":\"Layanan Galeri 24\",\"children\":[{\"label\":\"Perhiasan\",\"pathParams\":{\"slug\":\"perhiasan\"},\"urlLink\":\"\",\"pathName\":\"information-slug\"},{\"label\":\"Sentra Buyback Emas Galeri 24\",\"pathParams\":{\"slug\":\"sentra-buyback\"},\"pathName\":\"information-slug\"},{\"label\":\"Emas Custom Galeri 24\",\"pathParams\":{\"slug\":\"custom-emas\"},\"pathName\":\"information-slug\"},{\"label\":\"Konsinyasi Galeri 24\",\"pathParams\":{\"slug\":\"konsinyasi-emas-batangan\"},\"pathName\":\"information-slug\"}]},{\"label\":\"Syarat dan Ketentuan\",\"pathName\":\"information-slug\",\"pathParams\":{\"slug\":\"term-condition\"},\"children\":[]},{\"label\":\"FAQ\",\"pathName\":\"faq\"},{\"label\":\"Kebijakan Privasi\",\"pathName\":\"information-slug\",\"pathParams\":{\"slug\":\"privacy-policy\"},\"children\":[]},{\"label\":\"Persetujuan Data Nasabah\",\"pathParams\":{\"slug\":\"perlindungan-data-nasabah-o8wxp\"},\"pathName\":\"information-slug\"}]},{\"label\":\"Harga Emas\",\"pathName\":\"goldprice\",\"children\":[]},{\"label\":\"Outlet\",\"pathName\":\"outlet\"},{\"label\":\"Ruang Media\",\"children\":[{\"label\":\"Kabar Emas\",\"pathParams\":{\"slug\":\"Kabar-Emas\"},\"pathName\":\"articles-category-slug\"}]},{\"label\":\"Promo\",\"pathParams\":{\"slug\":\"Promo\"},\"pathName\":\"articles-category-slug\"}]",
-        "createdAt": "2023-12-02T05:45:36.077Z",
-        "updatedAt": "2026-09-16T01:59:44.450Z"
-      }
+      "https://galeri24.co.id/api/banners": [
+        {
+          "id": "4720e6c1-9bb9-4650-b58d-c7f6d668907c",
+          "group": "HERO",
+          "title": "-",
+          "description": "-",
+          "orderNumber": 0,
+          "ctaLabel": "",
+          "ctaUrl": "",
+          "imageName": "Info Pengiriman Online (1).png",
+          "imageMimeType": "image/png",
+          "imagePath": "images/9f113516e5c746dd6542b3277895c83c",
+          "createdAt": "2026-07-27T07:31:23.389Z",
+          "updatedAt": "2026-07-27T07:31:23.389Z"
+        },
+        {
+          "id": "fe244ad8-8ffb-44bc-bb13-5e7ef1fd81fb",
+          "group": "HERO",
+          "title": "-",
+          "description": "-",
+          "orderNumber": 0,
+          "ctaLabel": "",
+          "ctaUrl": "",
+          "imageName": "PAYDAY (1280 x 720 mm) (4).jpg",
+          "imageMimeType": "image/jpeg",
+          "imagePath": "images/4e9a38e042aae812cac75ffed7008640",
+          "createdAt": "2026-12-11T09:28:39.806Z",
+          "updatedAt": "2026-12-11T09:28:39.806Z"
+        },
+        {
+          "id": "50a2efd0-46de-4e24-9f0a-c1579c1de7a3",
+          "group": "HERO",
+          "title": "-",
+          "description": "-",
+          "orderNumber": 1,
+          "ctaLabel": "",
+          "ctaUrl": "",
+          "imageName": "Website Keunggulan Aplikasi.png",
+          "imageMimeType": "image/png",
+          "imagePath": "images/635b86afc3d137e1003af8c9011eea1a",
+          "createdAt": "2026-12-01T03:22:18.303Z",
+          "updatedAt": "2026-12-01T03:22:18.303Z"
+        },
+        {
+          "id": "cf4b1863-0955-429f-a021-0921485c6007",
+          "group": "HERO",
+          "title": ".",
+          "description": ".",
+          "orderNumber": 1,
+          "ctaLabel": "",
+          "ctaUrl": "",
+          "imageName": "Melayani Sepenuh Hati - 1600x900.png",
+          "imageMimeType": "image/png",
+          "imagePath": "images/11e0f5714449e2edf8749f88aeb9fef4",
+          "createdAt": "2025-12-20T07:46:35.871Z",
+          "updatedAt": "2025-12-22T01:37:33.705Z"
+        },
+        {
+          "id": "88398fdd-e801-46f5-b237-c202d2233593",
+          "group": "HERO",
+          "title": "-",
+          "description": "",
+          "orderNumber": 2,
+          "ctaLabel": "",
+          "ctaUrl": "",
+          "imageName": "Copy of Template - Banner Website  (3).png",
+          "imageMimeType": "image/png",
+          "imagePath": "images/a17b2a75191f64836ab6eb1d2b57ee3b",
+          "createdAt": "2024-11-20T08:37:57.954Z",
+          "updatedAt": "2026-06-11T14:27:14.221Z"
+        },
+        {
+          "id": "137cff33-49cc-4101-ae05-5f398dce737a",
+          "group": "HERO",
+          "title": ".",
+          "description": "",
+          "orderNumber": 4,
+          "ctaLabel": "",
+          "ctaUrl": "",
+          "imageName": "Promo EB Natal Emd Year.png",
+          "imageMimeType": "image/png",
+          "imagePath": "images/3823044a1079ac92c3c01eabf17640ba",
+          "createdAt": "2026-12-21T03:56:20.049Z",
+          "updatedAt": "2026-12-21T03:56:58.958Z"
+        }
+      ]
     },
     "api_count": 3,
     "__NUXT__": [
@@ -2447,7 +2447,7 @@
       },
       [
         "Date",
-        "2026-12-23T11:16:16.242Z"
+        "2026-12-23T18:49:41.514Z"
       ],
       false,
       100,
