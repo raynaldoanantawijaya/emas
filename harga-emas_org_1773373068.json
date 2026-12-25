@@ -3,7 +3,7 @@
     "url": "https://harga-emas.org/",
     "source": "Harga-Emas.org",
     "technique_used": "Direct Request",
-    "scrape_date": "2026-12-25T06:59:35.114856"
+    "scrape_date": "2026-12-25T12:44:19.403162"
   },
   "data": {
     "technique": "direct_request",
@@ -18,18 +18,18 @@
         "rows": [
           {
             "Satuan": "Ounce (oz)",
-            "USD": "3.636,8(+18,76)",
-            "IDR": "66.988.259,3(+258.378,14)"
+            "USD": "3.636,8(-8,28)",
+            "IDR": "66.988.259,3(-236.320,17)"
           },
           {
             "Satuan": "Gram (gr)",
-            "USD": "116,93(+0,6)",
-            "IDR": "2.153.722,55(+8.307,05)"
+            "USD": "116,93(-0,27)",
+            "IDR": "2.153.722,55(-7.597,87)"
           },
           {
             "Satuan": "Kilogram (kg)",
-            "USD": "116.925,84(+603,15)",
-            "IDR": "2.153.722.550(+8.307.050)"
+            "USD": "116.925,84(-266,21)",
+            "IDR": "2.153.722.550(-7.597.870)"
           }
         ]
       },
@@ -99,7 +99,7 @@
           {
             "Satuan Gram": "",
             "Antam per Gram (Rp)": "Update harga LM Antam:23 Oktober 2026 pukul 10.46Harga pembelian kembali:Rp2.421.000/grm",
-            "Pegadaian per Gram (Rp)": "Update harga LM Pegadaian:24 Desember 2026"
+            "Pegadaian per Gram (Rp)": "Update harga LM Pegadaian:25 Desember 2026"
           }
         ]
       },
@@ -113,63 +113,63 @@
         "rows": [
           {
             "Satuan Gram": "1",
-            "Jual per Gram (Rp)": "302.900",
-            "Beli per Gram (Rp)": "210.100"
+            "Jual per Gram (Rp)": "303.100",
+            "Beli per Gram (Rp)": "210.300"
           },
           {
             "Satuan Gram": "5",
-            "Jual per Gram (Rp)": "1.214.500",
-            "Beli per Gram (Rp)": "1.050.500"
+            "Jual per Gram (Rp)": "1.215.500",
+            "Beli per Gram (Rp)": "1.051.500"
           },
           {
             "Satuan Gram": "10",
-            "Jual per Gram (Rp)": "2.247.000",
-            "Beli per Gram (Rp)": "2.101.000"
+            "Jual per Gram (Rp)": "2.249.000",
+            "Beli per Gram (Rp)": "2.103.000"
           },
           {
             "Satuan Gram": "20",
-            "Jual per Gram (Rp)": "4.432.000",
-            "Beli per Gram (Rp)": "4.202.000"
+            "Jual per Gram (Rp)": "4.436.000",
+            "Beli per Gram (Rp)": "4.206.000"
           },
           {
             "Satuan Gram": "25",
-            "Jual per Gram (Rp)": "681.500",
-            "Beli per Gram (Rp)": "525.250"
+            "Jual per Gram (Rp)": "682.000",
+            "Beli per Gram (Rp)": "525.750"
           },
           {
             "Satuan Gram": "30",
-            "Jual per Gram (Rp)": "6.639.000",
-            "Beli per Gram (Rp)": "6.303.000"
+            "Jual per Gram (Rp)": "6.645.000",
+            "Beli per Gram (Rp)": "6.309.000"
           },
           {
             "Satuan Gram": "40",
-            "Jual per Gram (Rp)": "8.818.000",
-            "Beli per Gram (Rp)": "8.404.000"
+            "Jual per Gram (Rp)": "8.826.000",
+            "Beli per Gram (Rp)": "8.412.000"
           },
           {
             "Satuan Gram": "50",
-            "Jual per Gram (Rp)": "10.895.000",
-            "Beli per Gram (Rp)": "10.505.000"
+            "Jual per Gram (Rp)": "10.905.000",
+            "Beli per Gram (Rp)": "10.515.000"
           },
           {
             "Satuan Gram": "100",
-            "Jual per Gram (Rp)": "21.614.000",
-            "Beli per Gram (Rp)": "21.010.000"
+            "Jual per Gram (Rp)": "21.634.000",
+            "Beli per Gram (Rp)": "21.030.000"
           },
           {
             "Satuan Gram": "250",
-            "Jual per Gram (Rp)": "53.914.000",
-            "Beli per Gram (Rp)": "52.525.000"
+            "Jual per Gram (Rp)": "53.964.000",
+            "Beli per Gram (Rp)": "52.575.000"
           },
           {
             "Satuan Gram": "500",
-            "Jual per Gram (Rp)": "107.415.000",
-            "Beli per Gram (Rp)": "105.050.000"
+            "Jual per Gram (Rp)": "107.515.000",
+            "Beli per Gram (Rp)": "105.150.000"
           },
           {
             "Satuan Gram": "1000",
-            "Jual per Gram (Rp)": "214.700.000",
-            "Beli per Gram (Rp)": "210.100.000"
+            "Jual per Gram (Rp)": "214.900.000",
+            "Beli per Gram (Rp)": "210.300.000"
           }
         ]
       },
@@ -378,47 +378,47 @@
           },
           {
             "Kurs": "AUD",
-            "Beli": "11.8935",
-            "Jual": "12.1082"
+            "Beli": "11.8953",
+            "Jual": "12.1138"
           },
           {
             "Kurs": "CAD",
             "Beli": "12.7382",
-            "Jual": "12.947"
+            "Jual": "12.9479"
           },
           {
             "Kurs": "CHF",
-            "Beli": "21.1654",
-            "Jual": "21.5322"
+            "Beli": "21.1581",
+            "Jual": "21.5372"
           },
           {
             "Kurs": "DKK",
-            "Beli": "2.618",
-            "Jual": "2.6574"
+            "Beli": "2.6172",
+            "Jual": "2.6566"
           },
           {
             "Kurs": "EUR",
-            "Beli": "19.5538",
-            "Jual": "19.8805"
+            "Beli": "19.5483",
+            "Jual": "19.8786"
           },
           {
             "Kurs": "GBP",
-            "Beli": "23.3555",
-            "Jual": "23.7397"
+            "Beli": "23.3354",
+            "Jual": "23.7285"
           },
           {
             "Kurs": "HKD",
-            "Beli": "2.3326",
+            "Beli": "2.3328",
             "Jual": "2.3676"
           },
           {
             "Kurs": "JPY",
-            "Beli": "11263",
-            "Jual": "11490"
+            "Beli": "11266",
+            "Jual": "11494"
           },
           {
             "Kurs": "KRW",
-            "Beli": "1325",
+            "Beli": "1326",
             "Jual": "1441"
           },
           {
@@ -428,28 +428,28 @@
           },
           {
             "Kurs": "NZD",
-            "Beli": "9.8399",
-            "Jual": "10.0302"
+            "Beli": "9.8363",
+            "Jual": "10.019"
           },
           {
             "Kurs": "SAR",
-            "Beli": "4.8718",
+            "Beli": "4.875",
             "Jual": "4.9447"
           },
           {
             "Kurs": "SEK",
-            "Beli": "1.7018",
-            "Jual": "1.8138"
+            "Beli": "1.6994",
+            "Jual": "1.8157"
           },
           {
             "Kurs": "SGD",
-            "Beli": "14.0701",
-            "Jual": "14.2989"
+            "Beli": "14.0679",
+            "Jual": "14.3022"
           },
           {
             "Kurs": "THB",
-            "Beli": "53600",
-            "Jual": "55006"
+            "Beli": "53521",
+            "Jual": "54892"
           },
           {
             "Kurs": "USD",
@@ -515,7 +515,7 @@
         "offers": {
           "@type": "Offer",
           "availability": "https://schema.org/InStock",
-          "price": 2168165,
+          "price": 2169165,
           "priceCurrency": "IDR"
         },
         "provider": {
