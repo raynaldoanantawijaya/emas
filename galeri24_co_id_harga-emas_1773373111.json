@@ -3,7 +3,7 @@
     "url": "https://galeri24.co.id/harga-emas",
     "source": "Galeri24",
     "technique_used": "Network Capture + DOM Extraction",
-    "scrape_date": "2026-12-26T12:09:45.233479"
+    "scrape_date": "2026-12-26T21:46:41.340095"
   },
   "data": {
     "technique": "network_capture",
@@ -14,6 +14,106 @@
         "createdAt": "2023-12-02T05:45:36.077Z",
         "updatedAt": "2026-09-16T01:59:44.450Z"
       },
+      "https://galeri24.co.id/api/banners": [
+        {
+          "id": "3cd096ad-3a7d-4615-b028-3dce08ae2aeb",
+          "group": "HERO",
+          "title": "-",
+          "description": "-",
+          "orderNumber": 0,
+          "ctaLabel": "",
+          "ctaUrl": "",
+          "imageName": "Website Libur Natal.png",
+          "imageMimeType": "image/png",
+          "imagePath": "images/1c4f0535a263aff7046fc7dd1890fb4c",
+          "createdAt": "2026-12-24T01:27:52.552Z",
+          "updatedAt": "2026-12-24T02:12:42.485Z"
+        },
+        {
+          "id": "4720e6c1-9bb9-4650-b58d-c7f6d668907c",
+          "group": "HERO",
+          "title": "-",
+          "description": "-",
+          "orderNumber": 0,
+          "ctaLabel": "",
+          "ctaUrl": "",
+          "imageName": "Info Pengiriman Online (1).png",
+          "imageMimeType": "image/png",
+          "imagePath": "images/9f113516e5c746dd6542b3277895c83c",
+          "createdAt": "2026-07-27T07:31:23.389Z",
+          "updatedAt": "2026-07-27T07:31:23.389Z"
+        },
+        {
+          "id": "fe244ad8-8ffb-44bc-bb13-5e7ef1fd81fb",
+          "group": "HERO",
+          "title": "-",
+          "description": "-",
+          "orderNumber": 0,
+          "ctaLabel": "",
+          "ctaUrl": "",
+          "imageName": "PAYDAY (1280 x 720 mm) (4).jpg",
+          "imageMimeType": "image/jpeg",
+          "imagePath": "images/4e9a38e042aae812cac75ffed7008640",
+          "createdAt": "2026-12-11T09:28:39.806Z",
+          "updatedAt": "2026-12-11T09:28:39.806Z"
+        },
+        {
+          "id": "50a2efd0-46de-4e24-9f0a-c1579c1de7a3",
+          "group": "HERO",
+          "title": "-",
+          "description": "-",
+          "orderNumber": 1,
+          "ctaLabel": "",
+          "ctaUrl": "",
+          "imageName": "Website Keunggulan Aplikasi.png",
+          "imageMimeType": "image/png",
+          "imagePath": "images/635b86afc3d137e1003af8c9011eea1a",
+          "createdAt": "2026-12-01T03:22:18.303Z",
+          "updatedAt": "2026-12-01T03:22:18.303Z"
+        },
+        {
+          "id": "cf4b1863-0955-429f-a021-0921485c6007",
+          "group": "HERO",
+          "title": ".",
+          "description": ".",
+          "orderNumber": 1,
+          "ctaLabel": "",
+          "ctaUrl": "",
+          "imageName": "Melayani Sepenuh Hati - 1600x900.png",
+          "imageMimeType": "image/png",
+          "imagePath": "images/11e0f5714449e2edf8749f88aeb9fef4",
+          "createdAt": "2025-12-20T07:46:35.871Z",
+          "updatedAt": "2025-12-22T01:37:33.705Z"
+        },
+        {
+          "id": "88398fdd-e801-46f5-b237-c202d2233593",
+          "group": "HERO",
+          "title": "-",
+          "description": "",
+          "orderNumber": 2,
+          "ctaLabel": "",
+          "ctaUrl": "",
+          "imageName": "Copy of Template - Banner Website  (3).png",
+          "imageMimeType": "image/png",
+          "imagePath": "images/a17b2a75191f64836ab6eb1d2b57ee3b",
+          "createdAt": "2024-11-20T08:37:57.954Z",
+          "updatedAt": "2026-06-11T14:27:14.221Z"
+        },
+        {
+          "id": "137cff33-49cc-4101-ae05-5f398dce737a",
+          "group": "HERO",
+          "title": ".",
+          "description": "",
+          "orderNumber": 4,
+          "ctaLabel": "",
+          "ctaUrl": "",
+          "imageName": "Promo EB Natal Emd Year.png",
+          "imageMimeType": "image/png",
+          "imagePath": "images/3823044a1079ac92c3c01eabf17640ba",
+          "createdAt": "2026-12-21T03:56:20.049Z",
+          "updatedAt": "2026-12-21T03:56:58.958Z"
+        }
+      ],
       "https://galeri24.co.id/api/product-categories?take=1000": {
         "count": 9,
         "next": null,
@@ -128,107 +228,7 @@
             "updatedAt": "2024-01-25T07:27:29.985Z"
           }
         ]
-      },
-      "https://galeri24.co.id/api/banners": [
-        {
-          "id": "3cd096ad-3a7d-4615-b028-3dce08ae2aeb",
-          "group": "HERO",
-          "title": "-",
-          "description": "-",
-          "orderNumber": 0,
-          "ctaLabel": "",
-          "ctaUrl": "",
-          "imageName": "Website Libur Natal.png",
-          "imageMimeType": "image/png",
-          "imagePath": "images/1c4f0535a263aff7046fc7dd1890fb4c",
-          "createdAt": "2026-12-24T01:27:52.552Z",
-          "updatedAt": "2026-12-24T02:12:42.485Z"
-        },
-        {
-          "id": "4720e6c1-9bb9-4650-b58d-c7f6d668907c",
-          "group": "HERO",
-          "title": "-",
-          "description": "-",
-          "orderNumber": 0,
-          "ctaLabel": "",
-          "ctaUrl": "",
-          "imageName": "Info Pengiriman Online (1).png",
-          "imageMimeType": "image/png",
-          "imagePath": "images/9f113516e5c746dd6542b3277895c83c",
-          "createdAt": "2026-07-27T07:31:23.389Z",
-          "updatedAt": "2026-07-27T07:31:23.389Z"
-        },
-        {
-          "id": "fe244ad8-8ffb-44bc-bb13-5e7ef1fd81fb",
-          "group": "HERO",
-          "title": "-",
-          "description": "-",
-          "orderNumber": 0,
-          "ctaLabel": "",
-          "ctaUrl": "",
-          "imageName": "PAYDAY (1280 x 720 mm) (4).jpg",
-          "imageMimeType": "image/jpeg",
-          "imagePath": "images/4e9a38e042aae812cac75ffed7008640",
-          "createdAt": "2026-12-11T09:28:39.806Z",
-          "updatedAt": "2026-12-11T09:28:39.806Z"
-        },
-        {
-          "id": "50a2efd0-46de-4e24-9f0a-c1579c1de7a3",
-          "group": "HERO",
-          "title": "-",
-          "description": "-",
-          "orderNumber": 1,
-          "ctaLabel": "",
-          "ctaUrl": "",
-          "imageName": "Website Keunggulan Aplikasi.png",
-          "imageMimeType": "image/png",
-          "imagePath": "images/635b86afc3d137e1003af8c9011eea1a",
-          "createdAt": "2026-12-01T03:22:18.303Z",
-          "updatedAt": "2026-12-01T03:22:18.303Z"
-        },
-        {
-          "id": "cf4b1863-0955-429f-a021-0921485c6007",
-          "group": "HERO",
-          "title": ".",
-          "description": ".",
-          "orderNumber": 1,
-          "ctaLabel": "",
-          "ctaUrl": "",
-          "imageName": "Melayani Sepenuh Hati - 1600x900.png",
-          "imageMimeType": "image/png",
-          "imagePath": "images/11e0f5714449e2edf8749f88aeb9fef4",
-          "createdAt": "2025-12-20T07:46:35.871Z",
-          "updatedAt": "2025-12-22T01:37:33.705Z"
-        },
-        {
-          "id": "88398fdd-e801-46f5-b237-c202d2233593",
-          "group": "HERO",
-          "title": "-",
-          "description": "",
-          "orderNumber": 2,
-          "ctaLabel": "",
-          "ctaUrl": "",
-          "imageName": "Copy of Template - Banner Website  (3).png",
-          "imageMimeType": "image/png",
-          "imagePath": "images/a17b2a75191f64836ab6eb1d2b57ee3b",
-          "createdAt": "2024-11-20T08:37:57.954Z",
-          "updatedAt": "2026-06-11T14:27:14.221Z"
-        },
-        {
-          "id": "137cff33-49cc-4101-ae05-5f398dce737a",
-          "group": "HERO",
-          "title": ".",
-          "description": "",
-          "orderNumber": 4,
-          "ctaLabel": "",
-          "ctaUrl": "",
-          "imageName": "Promo EB Natal Emd Year.png",
-          "imageMimeType": "image/png",
-          "imagePath": "images/3823044a1079ac92c3c01eabf17640ba",
-          "createdAt": "2026-12-21T03:56:20.049Z",
-          "updatedAt": "2026-12-21T03:56:58.958Z"
-        }
-      ]
+      }
     },
     "api_count": 3,
     "__NUXT__": [
@@ -2443,7 +2443,7 @@
       },
       [
         "Date",
-        "2026-12-26T05:09:22.756Z"
+        "2026-12-26T14:46:18.529Z"
       ],
       false,
       100,
