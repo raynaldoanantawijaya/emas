@@ -3,7 +3,7 @@
     "url": "https://harga-emas.org/",
     "source": "Harga-Emas.org",
     "technique_used": "Direct Request",
-    "scrape_date": "2026-12-27T22:11:35.164864"
+    "scrape_date": "2026-12-28T03:29:19.473076"
   },
   "data": {
     "technique": "direct_request",
@@ -373,8 +373,8 @@
         "rows": [
           {
             "Kurs": "AED",
-            "Beli": "4.9574",
-            "Jual": "5.0735"
+            "Beli": "4.957",
+            "Jual": "5.0738"
           },
           {
             "Kurs": "AUD",
@@ -384,7 +384,7 @@
           {
             "Kurs": "CAD",
             "Beli": "12.7408",
-            "Jual": "12.947"
+            "Jual": "12.946"
           },
           {
             "Kurs": "CHF",
@@ -403,12 +403,12 @@
           },
           {
             "Kurs": "GBP",
-            "Beli": "23.3866",
-            "Jual": "23.7675"
+            "Beli": "23.3683",
+            "Jual": "23.7508"
           },
           {
             "Kurs": "HKD",
-            "Beli": "2.3326",
+            "Beli": "2.3328",
             "Jual": "2.3676"
           },
           {
@@ -428,8 +428,8 @@
           },
           {
             "Kurs": "NZD",
-            "Beli": "9.8509",
-            "Jual": "10.0339"
+            "Beli": "9.8308",
+            "Jual": "10.0135"
           },
           {
             "Kurs": "SAR",
@@ -438,12 +438,12 @@
           },
           {
             "Kurs": "SEK",
-            "Beli": "1.701",
-            "Jual": "1.8102"
+            "Beli": "1.7024",
+            "Jual": "1.8114"
           },
           {
             "Kurs": "SGD",
-            "Beli": "14.069",
+            "Beli": "14.0625",
             "Jual": "14.2978"
           },
           {
