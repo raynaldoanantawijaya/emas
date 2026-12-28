@@ -3,7 +3,7 @@
     "url": "https://galeri24.co.id/harga-emas",
     "source": "Galeri24",
     "technique_used": "Network Capture + DOM Extraction",
-    "scrape_date": "2026-12-28T12:26:58.476231"
+    "scrape_date": "2026-12-29T01:46:00.283712"
   },
   "data": {
     "technique": "network_capture",
@@ -65,7 +65,7 @@
             "isMenu": true,
             "isHome": true,
             "createdAt": "2023-11-22T09:48:25.753Z",
-            "updatedAt": "2026-09-25T11:15:44.205Z"
+            "updatedAt": "2026-12-27T02:33:18.885Z"
           },
           {
             "id": "91ecaf30-d3a0-49f9-a60a-964f3cd91c18",
@@ -2442,7 +2442,7 @@
       },
       [
         "Date",
-        "2026-12-28T05:26:34.909Z"
+        "2026-12-28T18:45:37.248Z"
       ],
       false,
       100,
