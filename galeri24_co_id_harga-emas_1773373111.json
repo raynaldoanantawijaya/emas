@@ -3,7 +3,7 @@
     "url": "https://galeri24.co.id/harga-emas",
     "source": "Galeri24",
     "technique_used": "Network Capture + DOM Extraction",
-    "scrape_date": "2026-12-31T12:37:56.418081"
+    "scrape_date": "2026-12-31T23:07:12.751697"
   },
   "data": {
     "technique": "network_capture",
@@ -143,6 +143,20 @@
           "imagePath": "images/9f113516e5c746dd6542b3277895c83c",
           "createdAt": "2026-07-27T07:31:23.389Z",
           "updatedAt": "2026-07-27T07:31:23.389Z"
+        },
+        {
+          "id": "f1f2e9f6-d3e9-4539-bf85-7c91ed1ebf1b",
+          "group": "HERO",
+          "title": "-",
+          "description": "-",
+          "orderNumber": 0,
+          "ctaLabel": "",
+          "ctaUrl": "",
+          "imageName": "WhatsApp Image 2026-12-31 at 14.08.13.jpeg",
+          "imageMimeType": "image/jpeg",
+          "imagePath": "images/87627894cd521e599d495ac697e74dc5",
+          "createdAt": "2026-12-31T09:27:55.539Z",
+          "updatedAt": "2026-12-31T09:27:55.539Z"
         },
         {
           "id": "50a2efd0-46de-4e24-9f0a-c1579c1de7a3",
@@ -2432,7 +2446,7 @@
       },
       [
         "Date",
-        "2026-12-31T05:37:34.024Z"
+        "2026-12-31T16:06:50.396Z"
       ],
       false,
       100,
