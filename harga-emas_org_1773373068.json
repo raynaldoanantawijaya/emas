@@ -3,7 +3,7 @@
     "url": "https://harga-emas.org/",
     "source": "Harga-Emas.org",
     "technique_used": "Direct Request",
-    "scrape_date": "2027-01-01T19:20:18.750302"
+    "scrape_date": "2027-01-02T05:01:21.920065"
   },
   "data": {
     "technique": "direct_request",
@@ -18,18 +18,18 @@
         "rows": [
           {
             "Satuan": "Ounce (oz)",
-            "USD": "3.577,32(+22)",
-            "IDR": "66.258.978,88(+357.617,51)"
+            "USD": "3.577,32(-1,57)",
+            "IDR": "66.275.076,8(-24.187,62)"
           },
           {
             "Satuan": "Gram (gr)",
-            "USD": "115,01(+0,71)",
-            "IDR": "2.130.275,64(+11.497,67)"
+            "USD": "115,01(-0,05)",
+            "IDR": "2.130.793,2(-777,65)"
           },
           {
             "Satuan": "Kilogram (kg)",
-            "USD": "115.013,51(+707,32)",
-            "IDR": "2.130.275.640(+11.497.670)"
+            "USD": "115.013,51(-50,48)",
+            "IDR": "2.130.793.200(-777.650)"
           }
         ]
       },
@@ -373,8 +373,8 @@
         "rows": [
           {
             "Kurs": "AED",
-            "Beli": "4.9636",
-            "Jual": "5.0787"
+            "Beli": "4.9633",
+            "Jual": "5.0789"
           },
           {
             "Kurs": "AUD",
@@ -515,7 +515,7 @@
         "offers": {
           "@type": "Offer",
           "availability": "https://schema.org/InStock",
-          "price": 2160049,
+          "price": 2159833,
           "priceCurrency": "IDR"
         },
         "provider": {
